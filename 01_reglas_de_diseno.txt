@@ -1,0 +1,46 @@
+DOCUMENTO DE CONFIGURACIÓN DE MARCA: 01_reglas_de_diseno.txt
+APLICACIÓN: ARTplanning
+DOCENTE: Yizus Giraldo
+INSTITUCIÓN: Institución Educativa San José del Citará
+
+===============================================================================
+1. PALETA DE COLORES (Extraída del Escudo Institucional y Guía de Referencia)
+===============================================================================
+Para mantener consistencia, alegría y legibilidad en las guías escolares, las plantillas HTML/PDF de la aplicación web usarán estrictamente los siguientes colores:
+
+• Azul Principal (Identidad Escudo): #0D47A1 (Azul rey/marino del borde del escudo). Se usa para encabezados principales, contenedores de títulos y marcos estructurales.
+• Verde Esperanza (Fondo Escudo): #2E7D32 (Verde bosque del cuartel inferior izquierdo). Se usa para secciones de "Recuerda", "Materiales" o llamadas de atención importantes.
+• Blanco y Gris Claro (Fondos limpios): #FFFFFF y #F5F5F5. Son obligatorios como fondo del documento para que la guía "respire" visualmente, no se sature de color y sea fácil de leer o imprimir.
+• Acentos Vibrantes (Estilo Guía): Amarillo oro (#FFD54F) y Naranja (#FF9800) para resaltar conceptos clave, estrellas de logro, o pequeños elementos decorativos que simulen resaltadores de texto.
+
+===============================================================================
+2. TIPOGRAFÍA Y JERARQUÍA VISUAL
+===============================================================================
+Buscamos un estilo moderno, muy legible para los estudiantes, pero con un toque creativo. Se implementarán las siguientes familias tipográficas en la app:
+
+• Títulos Principales y Subtítulos: "Fredoka" o "Comic Neue" (en su variante Bold/Negrita). Son fuentes amigables, redondeadas, con excelente legibilidad escolar y que no pierden seriedad formal.
+• Cuerpo de Texto, Pasos e Instrucciones: "Arial" o "Open Sans" (Regular, tamaño 12pt mínimo). Una tipografía limpia, sin adornos, indispensable para que las instrucciones largas se entiendan perfectamente de un vistazo.
+
+===============================================================================
+3. ESTRUCTURA VISUAL FIJA POR PÁGINA (CONTENEDOR DE MARCA)
+===============================================================================
+Todas las planeaciones generadas por la aplicación web deben respetar una plantilla de cuadrícula fija (Grid Layout) dividida en tres partes para evitar que el diseño se rompa:
+
+A. ENCABEZADO INSTITUCIONAL REPETIBLE (En la parte superior de cada página):
+   - Al lado izquierdo: El escudo de la Institución Educativa San José del Citará (escalado de forma limpia, sin deformar).
+   - En el centro/derecha: Bloque de texto jerárquico centrado:
+     * Línea 1 (Negrita, Azul Principal): I.E. SAN JOSÉ DEL CITARÁ
+     * Línea 2 (Cursiva, Verde o Gris): "Forjando Futuro" (Lema del escudo)
+     * Línea 3 (Color de acento o negro): GRADO [X]° - ASIGNATURA: [Educación Artística / Lectura Crítica]
+     * Línea 4 (Título Grande): TEMA: [Nombre del Tema de la actividad maestra]
+
+B. CUERPO DE CONTENIDO (Sección Intermedia Dinámica):
+   - El contenido se distribuirá en cajas o bloques redondeados con bordes delgados de color azul o gris.
+   - Las instrucciones y los pasos a seguir deben ir numerados, con viñetas claras y espaciado de línea amplio (1.25).
+   - Las ilustraciones generadas por la IA deben estar alineadas a la derecha del texto o centradas justo debajo de la instrucción correspondiente, simulando el orden del archivo de referencia de Sofía.
+
+C. PIE DE PÁGINA CONTROLADO (En la parte inferior de cada página):
+   - Una línea divisoria delgada.
+   - Al lado izquierdo: "Docente: Yizus Giraldo"
+   - Al lado derecho: Indicador de número de página dinámico (ej. "Página X de Y").
+   - En el cierre de la planeación, incluir de manera obligatoria una caja de autoevaluación o "checklist" para el estudiante con ítems de verificación (ej. "Mi trabajo está limpio", "Seguí las instrucciones").
